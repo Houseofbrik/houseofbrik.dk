@@ -2,9 +2,8 @@ import type { Metadata } from "next";
 import HouseOfBrikClient from "./HouseOfBrikClient";
 
 export const metadata: Metadata = {
-  title: "Brætspilscafé i Lyngby | House of Brik",
-  description:
-    "Leder du efter noget hyggeligt at lave i Lyngby? Besøg House of Brik – en moderne brætspilscafé med spil, kaffe og hyggelige oplevelser for venner, par og familier.",
+  title: "Brætspilscafé i Kongens Lyngby | House of Brik",
+  description: "Besøg House of Brik – en hyggelig brætspilscafé (board game café) i Lyngby nær København. Nyd brætspil, kaffe, hygge og sociale aktiviteter med venner og familie.",
 };
 
 export default function Page() {

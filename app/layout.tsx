@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Brætspilscafé i Kongens Lyngby | House of Brik",
-  description: "House of Brik er en hyggelig brætspilscafé i Kongens Lyngby. Gå på opdagelse i vores brætspil, og nyd kaffe, snacks og nærvær med venner og familie.",
+  description: "Oplev House of Brik – en hyggelig brætspilscafé (board game café) i Kongens Lyngby nær København. Brætspil, hygge, kaffe og sociale aktiviteter for venner, par og familier.",
   icons: {
     icon: "/favicon.ico",
   },
@@ -59,8 +59,7 @@ url: "https://www.houseofbrik.dk",
     value: true,
   },
 ],
-              description:
-                "House of Brik er en moderne brætspilscafé og social café i Kongens Lyngby. Her mødes venner, par og familier om brætspil, kortspil, kaffe og hyggelige oplevelser. Et oplagt sted til en date, en hyggelig eftermiddag med familien eller en sjov aften med vennerne. House of Brik tilbyder indendørs aktiviteter og socialt samvær i afslappede, hyggelige omgivelser tæt på København.",
+description: "House of Brik er en moderne brætspilscafé (board game café) i Kongens Lyngby nær København. Her mødes venner, par og familier til brætspil, kortspil, hygge, kaffe og sociale aktiviteter i en afslappet loungestemning.",
                 address: {
                 "@type": "PostalAddress",
                 streetAddress: "Likørstræde 3",
