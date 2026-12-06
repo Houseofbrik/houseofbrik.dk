@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
+import { usePathname } from "next/navigation";
 
 type View = "home" | "welcome" | "events" | "findos" | "praktisk" | "booking" | "menu";
 
@@ -234,7 +235,9 @@ function HomePage({
   onOpenFindUs: () => void;
   onOpenBooking: () => void;
 }) {
-  return (
+const pathname = usePathname();
+
+return (
 <section className="relative z-10 flex flex-col px-4 pb-6 pt-[140px] text-center sm:px-6 md:pt-[148px]">
       {/* USP-KORT ØVERST */}
     <div className="order-2 mx-auto grid w-full max-w-6xl gap-3 md:grid-cols-3">
@@ -373,6 +376,16 @@ function HomePage({
   </p>
 </div>
 
+{(pathname === "/" || pathname === "/campaign") && (
+  <div className="mx-auto mb-4 w-fit max-w-full rounded-xl border border-[#F5F1E8]/30 px-4 py-2 lg:hidden">
+    <p className="font-serif text-xl text-[#F5F1E8]">
+      20 % STUDIERABAT
+    </p>
+    <p className="mt-1 text-xs text-[#D6D1C7]">
+      På Brik Tid ved fremvisning af studiekort
+    </p>
+  </div>
+)}
 <h1 className="font-serif text-3xl leading-[1.08] tracking-tight sm:text-5xl md:text-6xl lg:text-[4.25rem]">          Mere nærvær,
           <br />
           Mindre skærm,
@@ -384,7 +397,16 @@ function HomePage({
 En varm og afslappet brætspilscafé midt i Kongens Lyngby – skabt
           til gode spil, kaffe og tid sammen.
         </p>
-
+{(pathname === "/" || pathname === "/campaign") && (
+  <div className="mx-auto mt-4 hidden w-fit rounded-xl border border-[#F5F1E8]/30 px-6 py-3 lg:block">
+    <p className="font-serif text-2xl text-[#F5F1E8]">
+      20 % STUDIERABAT
+    </p>
+    <p className="mt-1 text-sm text-[#D6D1C7]">
+      På Brik Tid ved fremvisning af studiekort
+    </p>
+  </div>
+)}
 
         <button
           onClick={onOpenFindUs}
