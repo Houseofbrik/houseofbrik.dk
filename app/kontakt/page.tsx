@@ -2,9 +2,8 @@ import type { Metadata } from "next";
 import HouseOfBrikClient from "../HouseOfBrikClient";
 
 export const metadata: Metadata = {
-  title: "Kontakt House of Brik | Brætspilscafé i Kongens Lyngby",
-  description:
-    "Find House of Brik på Likørstræde 3 i Kongens Lyngby. Se vores adresse, åbningstider og vej til brætspilscaféen tæt på Lyngby Station.",
+  title: "Find House of Brik | Oplevelser i Kongens Lyngby",
+  description: "Besøg House of Brik på Likørstræde 3 i Kongens Lyngby. En brætspilscafé og social oplevelsesdestination i Lyngby centrum, tæt på Lyngby Station og DTU. Oplevelser og indendørs aktiviteter i Nordsjælland nær København. Se adresse, åbningstider og find vej.",
 };
 
 export default function KontaktPage() {
