@@ -363,10 +363,6 @@ return (
     Også uden spilleplaner.
   </p>
 </div>
-<div className="absolute left-[-10rem] top-10 z-20 mb-6 hidden w-fit -rotate-4 rounded-[1.5rem] bg-[#F5F1E8] px-5 py-4 text-center shadow-xl shadow-black/20 md:block">  <p className="whitespace-nowrap text-center font-serif text-2xl leading-snug text-[#294633] md:text-3xl">
-    Dørene er åbne<br />– kig indenfor!
-  </p>
-</div>
 <div className="absolute right-[-7rem] top-10 z-20 hidden w-[280px] rotate-4 rounded-[1.5rem] bg-[#F5F1E8] px-5 py-3 text-center shadow-xl shadow-black/20 md:block lg:right-[-11rem]">
   <p className="font-serif text-2xl leading-snug text-[#294633] md:text-3xl">
     Bare kaffe? Selvfølgelig!
