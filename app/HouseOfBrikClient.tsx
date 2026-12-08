@@ -378,7 +378,7 @@ return (
   Offline hygge starter her!
 </h1>
 {(pathname === "/" || pathname === "/campaign") && (
-  <div className="mx-auto mb-4 w-fit max-w-full rounded-xl border border-[#F5F1E8]/30 px-4 py-2 lg:hidden">
+<div className="mx-auto mt-4 mb-4 w-fit max-w-full rounded-xl border border-[#F5F1E8]/30 px-4 py-2 lg:hidden">
     <p className="font-serif text-xl text-[#F5F1E8]">
       20 % STUDIERABAT
     </p>
