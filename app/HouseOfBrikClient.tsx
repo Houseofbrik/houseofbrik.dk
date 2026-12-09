@@ -352,8 +352,8 @@ return (
 
       {/* KOMPAKT HERO */}
 <div className="relative order-1 mx-auto flex min-h-[calc(100svh-340px)] max-w-6xl flex-col items-center justify-center py-3 md:min-h-[calc(100svh-330px)] md:py-3">
-<div className="mb-6 w-fit -rotate-4 rounded-[1.5rem] bg-[#F5F1E8] px-5 py-4 text-center shadow-xl shadow-black/20 md:hidden">
-  <p className="font-serif text-2xl leading-snug text-[#294633]">
+<div className="-mt-4 mb-3 w-fit -rotate-4 rounded-[1.5rem] bg-[#F5F1E8] px-3 py-2 text-center shadow-xl shadow-black/20 md:hidden">
+  <p className="font-serif text-xl leading-snug text-[#294633]">
     Bare kaffe?<br />
     Selvfølgelig!
   </p>
@@ -369,7 +369,28 @@ return (
     Også uden spilleplaner ☕
   </p>
 </div>
-
+ {(pathname === "/" || pathname === "/campaign") && (
+<div className="relative z-20 mx-auto mb-4 w-[220px] max-w-full rounded-[1.5rem] bg-[#F5F1E8] px-4 py-2 text-[#294633] shadow-xl shadow-black/20 md:w-[240px] md:px-5 md:py-4 min-[1440px]:absolute min-[1440px]:left-[-17rem] min-[1440px]:top-10 min-[1440px]:m-0">  <p className="font-serif text-xl text-center">
+    Særlige åbningstider
+  </p>
+  <div className="my-2 border-t border-[#294633]/30 md:my-3" />
+  <div className="space-y-0.5 font-serif text-base md:space-y-2">
+      {[
+        ["23. december", "10–15"],
+        ["24. december", "Lukket"],
+        ["25. december", "Lukket"],
+        ["26. december", "12–21"],
+        ["31. december", "10–15"],
+        ["1. januar", "12–21"],
+      ].map(([date, hours]) => (
+        <div key={date} className="flex justify-between">
+          <span>{date}</span>
+          <span>{hours}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+)}
 <h1 className="font-serif text-3xl leading-[1.08] tracking-tight sm:text-5xl md:text-6xl lg:text-[4.25rem]">
   Mere nærvær,
   <br />
