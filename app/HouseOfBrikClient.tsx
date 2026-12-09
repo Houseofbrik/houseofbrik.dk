@@ -357,7 +357,7 @@ return (
     Bare kaffe?<br />
     Selvfølgelig!
   </p>
-  <p className="mt-1 font-serif text-sm leading-snug text-[#294633]">
+  <p className="mt-1 font-serif text-xs leading-snug text-[#294633]">
     Også uden spilleplaner ☕
   </p>
 </div>
@@ -374,7 +374,7 @@ return (
     Særlige åbningstider
   </p>
   <div className="my-2 border-t border-[#294633]/30 md:my-3" />
-  <div className="space-y-0.5 font-serif text-base md:space-y-2">
+<div className="space-y-0.5 font-serif text-sm md:text-base md:space-y-2">
       {[
         ["23. december", "10–15"],
         ["24. december", "Lukket"],
