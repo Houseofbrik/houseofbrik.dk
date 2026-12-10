@@ -59,7 +59,7 @@ const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
       {/* HEADER */}
 <header className="fixed left-0 top-0 z-50 w-full border-b border-white/10 bg-[#163224]/75 px-4 py-3 backdrop-blur-xl sm:px-6 md:px-12">        <div className="mx-auto flex w-full max-w-[1500px] items-center">
-          <div className="flex items-center gap-7 md:gap-12">
+          <div className="flex w-full items-center gap-7 md:w-auto md:gap-12">
             {/* LOGO */}
             <button
               onClick={goHome}
@@ -127,13 +127,16 @@ className="h-24 w-24 object-contain md:h-28 md:w-28"
 <button
   onClick={() => setIsMobileMenuOpen(true)}
   type="button"
-  className="ml-auto flex h-11 w-11 items-center justify-center rounded-full border border-[#F5F1E8]/20 text-[#F5F1E8] transition hover:bg-[#F5F1E8]/10 md:hidden"
-  aria-label="Åbn menu"
+  className="group ml-auto flex shrink-0 items-center gap-3 text-[#F5F1E8] md:hidden"
+  aria-label="Om Brik – åbn menu"
 >
-  <span className="flex flex-col gap-[5px]">
-    <span className="block h-[1px] w-5 bg-current" />
-    <span className="block h-[1px] w-5 bg-current" />
-    <span className="block h-[1px] w-5 bg-current" />
+  <span className="font-serif text-xl">Om Brik</span>
+  <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#F5F1E8]/20 transition group-hover:bg-[#F5F1E8]/10">
+    <span className="flex flex-col gap-[5px]">
+      <span className="block h-[1px] w-5 bg-current" />
+      <span className="block h-[1px] w-5 bg-current" />
+      <span className="block h-[1px] w-5 bg-current" />
+    </span>
   </span>
 </button>
           </div>
