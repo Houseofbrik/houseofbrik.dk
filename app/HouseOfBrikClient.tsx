@@ -374,7 +374,7 @@ return (
 </div>
  {(pathname === "/" || pathname === "/campaign") && (
 <div className="relative z-20 mx-auto mb-4 w-[220px] max-w-full rounded-[1.5rem] bg-[#F5F1E8] px-4 py-2 text-[#294633] shadow-xl shadow-black/20 md:w-[240px] md:px-5 md:py-4 min-[1440px]:absolute min-[1440px]:left-[-17rem] min-[1440px]:top-10 min-[1440px]:m-0">  <p className="font-serif text-xl text-center">
-    Særlige åbningstider
+Jul &amp; Nytår
   </p>
   <div className="my-2 border-t border-[#294633]/30 md:my-3" />
 <div className="space-y-0.5 font-serif text-sm md:text-base md:space-y-2">
