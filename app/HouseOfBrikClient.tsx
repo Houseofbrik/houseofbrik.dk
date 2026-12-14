@@ -804,28 +804,24 @@ function InfoPage({ label, title }: { label: string; title: string }) {
 </h1>
 
 <div className="mx-auto mt-4 max-w-4xl space-y-3 text-left text-base leading-6 text-[#D6D1C7] md:text-[17px] md:leading-7"></div><div className="mx-auto mt-4 max-w-4xl space-y-3 text-left text-base leading-8 text-[#D6D1C7] sm:text-lg">
-<p className="text-lg font-medium leading-7 text-[#F5F1E8]">
-  Det skal være nemt at være gæst hos House of Brik.
+<h2 className="text-lg font-medium leading-7 text-[#F5F1E8]">
+  Regn i Lyngby? Kom indenfor.
+</h2>
+
+<p>
+  House of Brik på Likørstræde midt i Kongens Lyngby er en hyggelig indendørs oplevelse på en regnvejrsdag, hvor I kan samles om et brætspil eller bare mødes over god kaffe og kage.
 </p>
 
 <p>
-  Gå på opdagelse i vores brætspilsbibliotek – fyldt med velkendte klassikere, moderne favoritter og spil, du måske ikke har mødt endnu.
+  Kom med familien, vennerne, kollegaerne eller din date. I vores brætspilscafé finder I både klassikere og nye spil. I kan skifte spil undervejs og prøve lige så mange, I har lyst til. Første gang på en brætspilscafé? Så er I lige så velkomne.
 </p>
 
-<p>
-  Biblioteket vokser hele tiden, og vi tilføjer løbende nye spil, så der altid er noget nyt at opdage.
-</p>
+<h2 className="text-lg font-medium leading-7 text-[#F5F1E8]">
+  Kan vi bare komme forbi til kaffe?
+</h2>
 
 <p>
-  I kan skifte spil undervejs og prøve lige så mange, I har lyst til.
-</p>
-
-<p>
-  Du behøver ikke være garvet brætspiller. Kom med vennerne, familien, kollegaerne eller din date. Her er plads til både dem, der kender reglerne udenad, og dem, der bare har lyst til at være med.
-</p>
-
-<p>
-  Vi serverer selv kaffe, kolde drikke og snacks, og derfor er det ikke muligt at medbringe egen mad og drikke.
+  Selvfølgelig! Slå jer ned til en kop kaffe, et stykke kage og en god snak. Vi serverer også kolde drikke og snacks. Egen mad og drikke må ikke medbringes.
 </p>
 
             <div className="pt-2 text-center">
