@@ -804,8 +804,7 @@ function InfoPage({ label, title }: { label: string; title: string }) {
 </h1>
 
 <div className="mx-auto mt-4 max-w-4xl space-y-3 text-left text-base leading-6 text-[#D6D1C7] md:text-[17px] md:leading-7"></div><div className="mx-auto mt-4 max-w-4xl space-y-3 text-left text-base leading-8 text-[#D6D1C7] sm:text-lg">
-<h2 className="text-lg font-medium leading-7 text-[#F5F1E8]">
-  Regn i Lyngby? Kom indenfor.
+<h2 className="text-xl font-semibold leading-7 text-[#F5F1E8]">  Regn i Lyngby? Kom indenfor.
 </h2>
 
 <p>
@@ -816,9 +815,7 @@ function InfoPage({ label, title }: { label: string; title: string }) {
   Kom med familien, vennerne, kollegaerne eller din date. I vores brætspilscafé finder I både klassikere og nye spil. I kan skifte spil undervejs og prøve lige så mange, I har lyst til. Første gang på en brætspilscafé? Så er I lige så velkomne.
 </p>
 
-<h2 className="text-lg font-medium leading-7 text-[#F5F1E8]">
-  Kan vi bare komme forbi til kaffe?
-</h2>
+<h2 className="text-xl font-semibold leading-7 text-[#F5F1E8]">Kan vi bare komme forbi til kaffe?</h2>
 
 <p>
   Selvfølgelig! Slå jer ned til en kop kaffe, et stykke kage og en god snak. Vi serverer også kolde drikke og snacks. Egen mad og drikke må ikke medbringes.
