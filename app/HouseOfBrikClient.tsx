@@ -427,7 +427,7 @@ En varm og afslappet brætspilscafé midt i Kongens Lyngby – skabt
           til gode spil, kaffe og tid sammen.
         </p>
 {(pathname === "/" || pathname === "/campaign") && (
-  <div className="mx-auto mt-4 hidden w-fit max-w-full items-stretch justify-center gap-4 lg:flex">
+    <div className={`mx-auto mt-4 hidden w-fit max-w-full items-stretch justify-center gap-4 ${pathname === "/" ? "lg:grid lg:grid-cols-2" : "lg:flex"}`}>
     {pathname === "/" && (
       <div className="rounded-xl border border-[#F5F1E8]/30 px-6 py-3">
         <p className="font-serif text-2xl text-[#F5F1E8]">BRIK TID</p>
@@ -439,7 +439,7 @@ En varm og afslappet brætspilscafé midt i Kongens Lyngby – skabt
         </p>
       </div>
     )}
-    <div className="rounded-xl border border-[#F5F1E8]/30 px-6 py-3">
+<div className="flex flex-col items-center justify-center rounded-xl border border-[#F5F1E8]/30 px-6 py-3 text-center">
       <p className="font-serif text-2xl text-[#F5F1E8]">
         20 % STUDIERABAT
       </p>
