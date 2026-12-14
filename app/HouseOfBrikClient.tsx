@@ -401,6 +401,17 @@ Jul &amp; Nytår
   <br />
   Offline hygge starter her!
 </h1>
+{pathname === "/" && (
+  <div className="mx-auto mt-4 w-fit max-w-full rounded-xl border border-[#F5F1E8]/30 px-4 py-2 lg:hidden">
+    <p className="font-serif text-lg text-[#F5F1E8]">BRIK TID</p>
+    <p className="mt-1 text-xs text-[#D6D1C7]">
+      3 timers spil · 89 kr. pr. person
+    </p>
+    <p className="mt-1 text-xs text-[#D6D1C7]">
+      Børn under 12 år spiller til halv pris
+    </p>
+  </div>
+)}
 {(pathname === "/" || pathname === "/campaign") && (
 <div className="mx-auto mt-4 mb-0 md:mb-4 w-fit max-w-full rounded-xl border border-[#F5F1E8]/30 px-4 py-2 lg:hidden">    <p className="font-serif text-xl text-[#F5F1E8]">
       20 % STUDIERABAT
@@ -416,13 +427,26 @@ En varm og afslappet brætspilscafé midt i Kongens Lyngby – skabt
           til gode spil, kaffe og tid sammen.
         </p>
 {(pathname === "/" || pathname === "/campaign") && (
-  <div className="mx-auto mt-4 hidden w-fit rounded-xl border border-[#F5F1E8]/30 px-6 py-3 lg:block">
-    <p className="font-serif text-2xl text-[#F5F1E8]">
-      20 % STUDIERABAT
-    </p>
-    <p className="mt-1 text-sm text-[#D6D1C7]">
-      På Brik Tid ved fremvisning af studiekort
-    </p>
+  <div className="mx-auto mt-4 hidden w-fit max-w-full items-stretch justify-center gap-4 lg:flex">
+    {pathname === "/" && (
+      <div className="rounded-xl border border-[#F5F1E8]/30 px-6 py-3">
+        <p className="font-serif text-2xl text-[#F5F1E8]">BRIK TID</p>
+        <p className="mt-1 text-sm text-[#D6D1C7]">
+          3 timers spil · 89 kr. pr. person
+        </p>
+        <p className="mt-1 text-sm text-[#D6D1C7]">
+          Børn under 12 år spiller til halv pris
+        </p>
+      </div>
+    )}
+    <div className="rounded-xl border border-[#F5F1E8]/30 px-6 py-3">
+      <p className="font-serif text-2xl text-[#F5F1E8]">
+        20 % STUDIERABAT
+      </p>
+      <p className="mt-1 text-sm text-[#D6D1C7]">
+        På Brik Tid ved fremvisning af studiekort
+      </p>
+    </div>
   </div>
 )}
 
