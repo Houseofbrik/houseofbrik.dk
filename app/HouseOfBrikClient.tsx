@@ -818,7 +818,15 @@ function InfoPage({ label, title }: { label: string; title: string }) {
 <h2 className="text-xl font-semibold leading-7 text-[#F5F1E8]">Kan vi bare komme forbi til kaffe?</h2>
 
 <p>
-  Selvfølgelig! Slå jer ned til en kop kaffe, et stykke kage og en god snak. Vi serverer også kolde drikke, snacks og <strong>sandwiches fra Det Sunde Køkken</strong>. Egen mad og drikke må ikke medbringes.
+  Selvfølgelig! Slå jer ned til en kop kaffe, et stykke kage og en god snak. Vi serverer også kolde drikke, snacks og <strong>sandwiches fra Det Sunde Køkken</strong>. Egen mad og drikke må ikke medbringes.{" "}
+  <a
+    href="/HOB%20Menukort.png"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="font-semibold underline underline-offset-4"
+  >
+    Se menukort og priser →
+  </a>
 </p>
             <div className="pt-2 text-center">
               <p className="font-serif text-xl text-[#F5F1E8] md:text-2xl">
