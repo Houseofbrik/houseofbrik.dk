@@ -818,9 +818,8 @@ function InfoPage({ label, title }: { label: string; title: string }) {
 <h2 className="text-xl font-semibold leading-7 text-[#F5F1E8]">Kan vi bare komme forbi til kaffe?</h2>
 
 <p>
-  Selvfølgelig! Slå jer ned til en kop kaffe, et stykke kage og en god snak. Vi serverer også kolde drikke og snacks. Egen mad og drikke må ikke medbringes.
+  Selvfølgelig! Slå jer ned til en kop kaffe, et stykke kage og en god snak. Vi serverer også kolde drikke, snacks og <strong>sandwiches fra Det Sunde Køkken</strong>. Egen mad og drikke må ikke medbringes.
 </p>
-
             <div className="pt-2 text-center">
               <p className="font-serif text-xl text-[#F5F1E8] md:text-2xl">
                 Mød op • Find et spil • Sæt jer ned
