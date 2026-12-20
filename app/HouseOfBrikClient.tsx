@@ -379,12 +379,17 @@ Jul &amp; Nytår
   <div className="my-2 border-t border-[#294633]/30 md:my-3" />
 <div className="space-y-0.5 font-serif text-sm md:text-base md:space-y-2">
       {[
-        ["23. december", "10–15"],
-        ["24. december", "Lukket"],
-        ["25. december", "Lukket"],
-        ["26. december", "12–21"],
-        ["31. december", "10–15"],
-        ["1. januar", "12–21"],
+["22. december", "10–20"],
+["23. december", "10–15"],
+["24. december", "Lukket"],
+["25. december", "Lukket"],
+["26. december", "12–21"],
+["27. december", "10–20"],
+["28. december", "10–20"],
+["29. december", "10–20"],
+["30. december", "10–20"],
+["31. december", "10–15"],
+["1. januar", "12–21"],
       ].map(([date, hours]) => (
         <div key={date} className="flex justify-between">
           <span>{date}</span>
