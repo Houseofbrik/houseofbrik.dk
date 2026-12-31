@@ -374,29 +374,56 @@ return (
 </div>
  {(pathname === "/" || pathname === "/campaign") && (
 <div className="relative z-20 mx-auto mb-4 w-[220px] max-w-full rounded-[1.5rem] bg-[#F5F1E8] px-4 py-2 text-[#294633] shadow-xl shadow-black/20 md:w-[240px] md:px-5 md:py-4 min-[1440px]:absolute min-[1440px]:left-[-17rem] min-[1440px]:top-10 min-[1440px]:m-0">  <p className="font-serif text-xl text-center">
-Jul &amp; Nytår
-  </p>
-  <div className="my-2 border-t border-[#294633]/30 md:my-3" />
+<span className="inline-flex items-center justify-center gap-2">
+  Nytår
+  <svg
+    viewBox="0 0 80 80"
+    className="h-10 w-10 md:h-12 md:w-12"
+    aria-hidden="true"
+  >
+    <g transform="rotate(35 40 39)" strokeLinejoin="round">
+      <path d="M40 4 L26 24 H54 Z" fill="#C5A260" stroke="#294633" strokeWidth="1.5" />
+      <path d="M31 19 L40 7 L40 24 H31Z" fill="#E4CB8D" />
+      <rect x="30" y="24" width="20" height="27" rx="2" fill="#294633" />
+      <path d="M30 26 L50 39 V46 L30 33Z" fill="#D9BD7C" />
+      <path d="M30 40 L45 50 H35 L30 47Z" fill="#D9BD7C" />
+      <path d="M33 25 V49" stroke="#788D72" strokeWidth="1.7" />
+      <path d="M40 51 V75" stroke="#997548" strokeWidth="3" strokeLinecap="round" />
+      <path d="M46 51 Q52 56 48 61" fill="none" stroke="#A48245" strokeWidth="1.6" />
+      <path d="M44 62 L42 66 M51 63 L55 67 M49 58 L55 56 M35 54 L29 60 M30 65 L26 69" stroke="#B48D42" strokeWidth="2" strokeLinecap="round" />
+    </g>
+    <path d="M10 12 V22 M5 17 H15 M64 3 V15 M58 9 H70 M69 39 V47 M65 43 H73 M12 45 V51 M9 48 H15" stroke="#BB9650" strokeWidth="1.5" strokeLinecap="round" />
+    <circle cx="23" cy="8" r="1.5" fill="#BB9650" />
+    <circle cx="70" cy="24" r="2" fill="#BB9650" />
+    <circle cx="6" cy="34" r="1.5" fill="#BB9650" />
+  </svg>
+</span>
+</p>
+
+<div className="my-2 border-t border-[#294633]/30 md:my-3" />
+
 <div className="space-y-0.5 font-serif text-sm md:text-base md:space-y-2">
-      {[
-["22. december", "10–20"],
-["23. december", "10–15"],
-["24. december", "Lukket"],
-["25. december", "Lukket"],
-["26. december", "12–21"],
-["27. december", "10–20"],
-["28. december", "10–20"],
-["29. december", "10–20"],
-["30. december", "10–20"],
-["31. december", "10–15"],
-["1. januar", "12–21"],
-      ].map(([date, hours]) => (
-        <div key={date} className="flex justify-between">
-          <span>{date}</span>
-          <span>{hours}</span>
-        </div>
-      ))}
+  {[
+    ["31. december", "10–15"],
+    ["1. januar", "12–21"],
+    ["2. januar", "10–21"],
+    ["3. januar", "10–20"],
+  ].map(([date, hours]) => (
+    <div key={date} className="flex justify-between">
+      <span>{date}</span>
+      <span>{hours}</span>
     </div>
+  ))}
+</div>
+
+<div className="my-2 border-t border-[#294633]/30 md:my-3" />
+
+<div className="text-center font-serif">
+  <p className="text-lg md:text-xl">Godt nytår!</p>
+  <p className="text-sm italic md:text-base">
+    Vi ses i det nye år.
+  </p>
+</div>
   </div>
 )}
 <h1 className="font-serif text-3xl leading-[1.08] tracking-tight sm:text-5xl md:text-6xl lg:text-[4.25rem]">
