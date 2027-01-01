@@ -11,6 +11,10 @@ const GOOGLE_MAPS_URL =
 export default function Home({ initialView = "home" }: { initialView?: View }) {
   const [view, setView] = useState<View>(initialView);
 const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const languagePathname = usePathname();
+  const languageRoutes: Record<string, string> = {"/": "/en", "/velkommen": "/en/welcome", "/foer-dit-besoeg": "/en/before-your-visit", "/menu": "/en/menu", "/kontakt": "/en/contact", "/events": "/en/events", "/campaign": "/en/campaign"};
+  const otherLanguageHref = languageRoutes[languagePathname ?? ""] ?? "/en";
+
     const goHome = () => {
     window.location.assign("/");
   };
@@ -140,6 +144,9 @@ className="h-24 w-24 object-contain md:h-28 md:w-28"
   </span>
 </button>
           </div>
+          <div className="ml-auto hidden shrink-0 items-center pl-4 md:flex">
+            <div role="group" aria-label="Vælg sprog" className="inline-flex items-center gap-2 rounded-full border border-[#F5F1E8]/20 px-3 py-2 text-xs"><span aria-current="true" className="font-semibold text-[#F5F1E8]">DA</span><span aria-hidden="true" className="text-[#F5F1E8]/30">/</span><a href={otherLanguageHref} hrefLang="en" lang="en" className="text-[#F5F1E8]/60 transition hover:text-white">EN</a></div>
+          </div>
         </div>
       </header>
 
@@ -153,6 +160,8 @@ className="h-24 w-24 object-contain md:h-28 md:w-28"
     />
 
     <div className="absolute right-0 top-0 flex h-full w-[82%] max-w-sm flex-col bg-[#163224] px-8 py-8 shadow-2xl">
+      <div className="flex items-center justify-between">
+        <div role="group" aria-label="Vælg sprog" className="inline-flex items-center gap-2 rounded-full border border-[#F5F1E8]/20 px-3 py-2 text-xs"><span aria-current="true" className="font-semibold text-[#F5F1E8]">DA</span><span aria-hidden="true" className="text-[#F5F1E8]/30">/</span><a href={otherLanguageHref} hrefLang="en" lang="en" className="text-[#F5F1E8]/60 transition hover:text-white">EN</a></div>
       <button
         type="button"
         onClick={() => setIsMobileMenuOpen(false)}
@@ -161,6 +170,7 @@ className="h-24 w-24 object-contain md:h-28 md:w-28"
       >
         ×
       </button>
+      </div>
 
       <nav className="mt-16 flex flex-col gap-8 font-serif text-3xl text-[#F5F1E8]">
  <a

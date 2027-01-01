@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import HouseOfBrikClient from "../HouseOfBrikClient";
+import HouseOfBrikClient from "../../HouseOfBrikClient";
 
 export const metadata: Metadata = {
   title: "House of Brik",
