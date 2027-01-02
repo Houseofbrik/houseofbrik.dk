@@ -63,7 +63,7 @@ const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
       {/* HEADER */}
 <header className="fixed left-0 top-0 z-50 w-full border-b border-white/10 bg-[#163224]/75 px-4 py-3 backdrop-blur-xl sm:px-6 md:px-12">        <div className="mx-auto flex w-full max-w-[1500px] items-center">
-          <div className="flex w-full items-center gap-7 md:w-auto md:gap-12">
+          <div className="flex w-full items-center gap-3 xl:w-auto xl:gap-12">
             {/* LOGO */}
             <button
               onClick={goHome}
@@ -83,7 +83,7 @@ className="h-24 w-24 object-contain md:h-28 md:w-28"
             </button>
 
             {/* NAVIGATION */}
-            <nav className="hidden items-center gap-8 text-sm text-[#F5F1E8]/80 md:flex">
+            <nav className="hidden items-center gap-8 text-sm text-[#F5F1E8]/80 xl:flex">
 <a
   href="/en/welcome"
   className="transition hover:text-white"
@@ -128,30 +128,27 @@ className="h-24 w-24 object-contain md:h-28 md:w-28"
 </a>
 </nav>
 {/* MOBIL MENU-KNAP */}
-<button
-  onClick={() => setIsMobileMenuOpen(true)}
-  type="button"
-  className="group ml-auto flex shrink-0 items-center gap-3 text-[#F5F1E8] md:hidden"
-  aria-label="About Brik – open menu"
->
-  <span className="font-serif text-xl">About Brik</span>
-  <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#F5F1E8]/20 transition group-hover:bg-[#F5F1E8]/10">
-    <span className="flex flex-col gap-[5px]">
-      <span className="block h-[1px] w-5 bg-current" />
-      <span className="block h-[1px] w-5 bg-current" />
-      <span className="block h-[1px] w-5 bg-current" />
-    </span>
-  </span>
-</button>
+<div className="ml-auto flex shrink-0 items-center gap-2 xl:hidden">
+  <button
+    onClick={() => setIsMobileMenuOpen(true)}
+    type="button"
+    aria-label="Open menu"
+    aria-expanded={isMobileMenuOpen}
+    className="flex min-h-11 items-center justify-center rounded-full border border-[#F5F1E8]/20 px-4 text-sm text-[#F5F1E8] transition hover:bg-[#F5F1E8]/10"
+  >
+    Menu
+  </button>
+  <div role="group" aria-label="Choose language" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#F5F1E8]/20 px-3 py-2 text-xs"><a href={otherLanguageHref} hrefLang="da" lang="da" className="text-[#F5F1E8]/60 transition hover:text-white">DA</a><span aria-hidden="true" className="text-[#F5F1E8]/30">/</span><span aria-current="true" className="font-semibold text-[#F5F1E8]">EN</span></div>
+</div>
           </div>
-          <div className="ml-auto hidden shrink-0 items-center pl-4 md:flex">
+          <div className="ml-auto hidden shrink-0 items-center pl-4 xl:flex">
             <div role="group" aria-label="Choose language" className="inline-flex items-center gap-2 rounded-full border border-[#F5F1E8]/20 px-3 py-2 text-xs"><a href={otherLanguageHref} hrefLang="da" lang="da" className="text-[#F5F1E8]/60 transition hover:text-white">DA</a><span aria-hidden="true" className="text-[#F5F1E8]/30">/</span><span aria-current="true" className="font-semibold text-[#F5F1E8]">EN</span></div>
           </div>
         </div>
       </header>
 
 {isMobileMenuOpen && (
-  <div className="fixed inset-0 z-[100] md:hidden">
+  <div className="fixed inset-0 z-[100] xl:hidden">
     <button
       type="button"
       aria-label="Close menu"
@@ -365,7 +362,7 @@ return (
 
       {/* KOMPAKT HERO */}
 <div className="relative order-1 mx-auto flex min-h-[calc(100svh-340px)] max-w-6xl flex-col items-center justify-center py-3 md:min-h-[calc(100svh-330px)] md:py-3">
-<div className="-mt-4 mb-3 w-fit -rotate-4 rounded-[1.5rem] bg-[#F5F1E8] px-3 py-2 text-center shadow-xl shadow-black/20 md:hidden">
+<div className="-mt-4 mb-3 w-fit -rotate-4 rounded-[1.5rem] bg-[#F5F1E8] px-3 py-2 text-center shadow-xl shadow-black/20 min-[1440px]:hidden">
   <p className="font-serif text-xl leading-snug text-[#294633]">
     Just coffee?<br />
     Of course!
@@ -374,7 +371,7 @@ return (
     No need to play ☕
   </p>
 </div>
-<div className="absolute right-[-7rem] top-5 z-20 hidden w-[280px] rotate-4 rounded-[1.5rem] bg-[#F5F1E8] px-5 py-3 text-center shadow-xl shadow-black/20 md:block lg:right-[-11rem]">
+<div className="absolute right-[-7rem] top-5 z-20 hidden w-[280px] rotate-4 rounded-[1.5rem] bg-[#F5F1E8] px-5 py-3 text-center shadow-xl shadow-black/20 min-[1440px]:block lg:right-[-11rem]">
   <p className="font-serif text-2xl leading-snug text-[#294633] md:text-3xl">
     Just coffee? Of course!
   </p>
@@ -382,60 +379,6 @@ return (
     No need to play ☕
   </p>
 </div>
- {(pathname === "/en" || pathname === "/en/campaign") && (
-<div className="relative z-20 mx-auto mb-4 w-[220px] max-w-full rounded-[1.5rem] bg-[#F5F1E8] px-4 py-2 text-[#294633] shadow-xl shadow-black/20 md:w-[240px] md:px-5 md:py-4 min-[1440px]:absolute min-[1440px]:left-[-17rem] min-[1440px]:top-10 min-[1440px]:m-0">  <p className="font-serif text-xl text-center">
-<span className="inline-flex items-center justify-center gap-2">
-  New Year
-  <svg
-    viewBox="0 0 80 80"
-    className="h-10 w-10 md:h-12 md:w-12"
-    aria-hidden="true"
-  >
-    <g transform="rotate(35 40 39)" strokeLinejoin="round">
-      <path d="M40 4 L26 24 H54 Z" fill="#C5A260" stroke="#294633" strokeWidth="1.5" />
-      <path d="M31 19 L40 7 L40 24 H31Z" fill="#E4CB8D" />
-      <rect x="30" y="24" width="20" height="27" rx="2" fill="#294633" />
-      <path d="M30 26 L50 39 V46 L30 33Z" fill="#D9BD7C" />
-      <path d="M30 40 L45 50 H35 L30 47Z" fill="#D9BD7C" />
-      <path d="M33 25 V49" stroke="#788D72" strokeWidth="1.7" />
-      <path d="M40 51 V75" stroke="#997548" strokeWidth="3" strokeLinecap="round" />
-      <path d="M46 51 Q52 56 48 61" fill="none" stroke="#A48245" strokeWidth="1.6" />
-      <path d="M44 62 L42 66 M51 63 L55 67 M49 58 L55 56 M35 54 L29 60 M30 65 L26 69" stroke="#B48D42" strokeWidth="2" strokeLinecap="round" />
-    </g>
-    <path d="M10 12 V22 M5 17 H15 M64 3 V15 M58 9 H70 M69 39 V47 M65 43 H73 M12 45 V51 M9 48 H15" stroke="#BB9650" strokeWidth="1.5" strokeLinecap="round" />
-    <circle cx="23" cy="8" r="1.5" fill="#BB9650" />
-    <circle cx="70" cy="24" r="2" fill="#BB9650" />
-    <circle cx="6" cy="34" r="1.5" fill="#BB9650" />
-  </svg>
-</span>
-</p>
-
-<div className="my-2 border-t border-[#294633]/30 md:my-3" />
-
-<div className="space-y-0.5 font-serif text-sm md:text-base md:space-y-2">
-  {[
-    ["31 December", "10–15"],
-    ["1 January", "12–21"],
-    ["2 January", "10–21"],
-    ["3 January", "10–20"],
-  ].map(([date, hours]) => (
-    <div key={date} className="flex justify-between">
-      <span>{date}</span>
-      <span>{hours}</span>
-    </div>
-  ))}
-</div>
-
-<div className="my-2 border-t border-[#294633]/30 md:my-3" />
-
-<div className="text-center font-serif">
-  <p className="text-lg md:text-xl">Happy New Year!</p>
-  <p className="text-sm italic md:text-base">
-    See you in the new year.
-  </p>
-</div>
-  </div>
-)}
 <h1 className="font-serif text-3xl leading-[1.08] tracking-tight sm:text-5xl md:text-6xl lg:text-[4.25rem]">
   More connection,
   <br />
